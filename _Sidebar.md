@@ -7,3 +7,5 @@
 - 기획
   - [주요 기능](https://github.com/codestates/im31project01/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
   - [Requirements](https://github.com/codestates/im31project01/wiki/Requirements)
+  - [와이어프레임](https://github.com/codestates/im31project01/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)
+  - [API Documents](https://github.com/codestates/im31project01/wiki/API)
