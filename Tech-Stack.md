@@ -1,1 +1,1 @@
-![TechStack](https://user-images.githubusercontent.com/80403988/138033000-87f25a79-0efd-4776-a057-541f5a83a751.png)
+![TechStack](https://user-images.githubusercontent.com/80403988/138034439-6cc1a208-7c93-4701-84a1-9ffc86517a0e.png)
