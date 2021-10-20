@@ -38,7 +38,7 @@ K: User.js 컨트롤러 기능 추가
 
 ### Git Flow
 
-![gitFlow](https://user-images.githubusercontent.com/80403988/138027050-0ea532f6-8f4a-4948-afce-e4cae54eff6c.png)
+![gitFlow](https://user-images.githubusercontent.com/80403988/138027186-fedb6fa9-1f2f-4f5c-a573-536c2a8331fb.png)
 
 ***
 
