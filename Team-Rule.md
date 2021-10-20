@@ -36,7 +36,9 @@ K: User.js 컨트롤러 기능 추가
 월급을 계산하기 위해 관련 함수를 추가
 ```
 
-### 브랜치 이름 형식
+### Git Flow
+
+![gitFlow](https://user-images.githubusercontent.com/80403988/138027050-0ea532f6-8f4a-4948-afce-e4cae54eff6c.png)
 
 ***
 
