@@ -1,7 +1,6 @@
-## 토글을 눌러주세요
 
-<details>
-<summary>김지윤</summary>
+
+### 김지윤
 <div markdown="1">       
 
 - Position: Back-End
@@ -9,10 +8,9 @@
 - Contributions : 
 
 </div>
-</details>
 
-<details>
-<summary>김명현</summary>
+
+### 김명현
 <div markdown="1">       
 
 - Position: Front-End
@@ -20,10 +18,10 @@
 - Contributions : 
 
 </div>
-</details>
 
-<details>
-<summary>장동혁</summary>
+
+
+### 장동혁
 <div markdown="1">       
 
 - Position: Back-End
@@ -31,10 +29,10 @@
 - Contributions : 
 
 </div>
-</details>
 
-<details>
-<summary>홍민혁</summary>
+
+
+### 홍민혁
 <div markdown="1">       
 
 - Position: Front-End
@@ -42,4 +40,3 @@
 - Contributions : 
 
 </div>
-</details>
