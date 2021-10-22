@@ -89,5 +89,6 @@ K: User.js 컨트롤러 기능 추가
 - AJAX 요청
 - 리턴문
 
-### 4. node 버전 통일 
+### 4. Node & npm 버전 통일 
 - Node v14.xx.x
+- npm v7.xx.x
