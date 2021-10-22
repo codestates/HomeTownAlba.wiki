@@ -39,6 +39,18 @@ K: User.js 컨트롤러 기능 추가
 
 ![gitFlow](https://user-images.githubusercontent.com/80403988/138027186-fedb6fa9-1f2f-4f5c-a573-536c2a8331fb.png)
 
+- upstream 저장소를 개인 깃허브에 folk 후 clone 하기
+
+- upstream의 dev 브랜치 정보를 pull로 내려받기
+  - ```git remote add upstream``` (내 PC에서 upstream remote 저장소 등록)
+  - ```git checkout dev``` (내 PC에서 dev 브랜치로 이동)
+  - ```git pull upstream dev``` (upstream dev 브랜치 pull 하기)
+
+- feature 브랜치로 작업 후 commit 및 mer 하기
+  - ```git checkout dev``` (내 PC에서 dev 브랜치로 이동하기)
+  - ```git branch featureN``` (dev에서 브랜치 파생시키기)
+  - ```git checkout featureN``` (featureN 브랜치로 이동 후 작업하기)
+
 ***
 
 ## 코드 작성 규칙
