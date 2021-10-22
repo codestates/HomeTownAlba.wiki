@@ -57,6 +57,16 @@ K: User.js 컨트롤러 기능 추가
   - merge pull request : upstream dev ← 개인 featureN
   - 팀원이 모두 모였을 때에만 merge 진행
 
+
+### 브랜치
+
+## 브랜치 이름 형식
+|종류|작명방식|특징|
+|---|---|---|
+|main|main|프로덕션 스냅샷 <br/> 가장 최신의 배포된 버전|
+|dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
+|feature|feature숫자 <br/> feature:문자|dev에 병합|
+
 ***
 
 ## 코드 작성 규칙
