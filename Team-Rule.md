@@ -90,5 +90,5 @@ K: User.js 컨트롤러 기능 추가
 - 리턴문
 
 ### 4. Node & npm 버전 통일 
-- Node v14.xx.x
-- npm v7.xx.x
+- Node v 14.xx.x
+- npm v 7.xx.x
