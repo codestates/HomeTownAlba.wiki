@@ -50,7 +50,7 @@ K: User.js 컨트롤러 기능 추가
   - ```git checkout dev``` (내 PC에서 dev 브랜치로 이동하기)
   - ```git branch featureN``` (dev에서 브랜치 파생시키기)
   - ```git checkout featureN``` (featureN 브랜치로 이동 후 작업하기)
-  - ```git commit -m '커밋메시지' (커밋)
+  - ```git commit -m '커밋메시지'``` (커밋)
   - ```git push origin featureN``` (개인 깃허브에 featureN 브랜치 push하기)
 
 - 개인 깃허브 feature 브랜치를 upstream dev 브랜치와 merge 하기
