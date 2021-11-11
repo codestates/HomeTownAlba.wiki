@@ -9,6 +9,13 @@ HomeTownAlba는 지도를 통해 우리동네 아르바이트 정보를 제공�
 
 편리한 위치 기반 서비스를 통해 가까운 일자리를 찾아보세요!
 
+링크 : https://www.hometownalba.com/
+
+### 로고
+
+![hometownalba](https://user-images.githubusercontent.com/80403988/141236509-0747eebd-3a81-45dd-b403-222a0e1d5801.png)
+
+
 ***
 
 ### 주요 기능
